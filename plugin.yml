@@ -1,0 +1,18 @@
+name: StaticBox Staging Check
+description: Verify that a staging release shows the expected text in hosted Chrome.
+author: https://staticbox.co
+requirements:
+  - node
+configuration:
+  properties:
+    allowed-host:
+      type: string
+      description: Exact hostname of the staging site you operate.
+    page-url:
+      type: string
+      description: HTTPS URL on the staging hostname.
+    expected-text:
+      type: string
+      description: Visible text that identifies the expected release.
+  required: [allowed-host, page-url, expected-text]
+  additionalProperties: false
