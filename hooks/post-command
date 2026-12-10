@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [[ "${BUILDKITE_COMMAND_EXIT_STATUS:-0}" != 0 ]]; then
+  exit 0
+fi
+
+exec node "$(dirname "${BASH_SOURCE[0]}")/../lib/check.cjs"
