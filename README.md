@@ -4,7 +4,7 @@ After a Buildkite deployment step succeeds, open its staging page in hosted Chro
 
 ## Example
 
-Try the example with Node.js 22 or later on the agent. [Start a StaticBox trial](https://staticbox.co/start?ref=buildkite_plugin), create an API key from the browser dashboard, and set it as `STATICBOX_API_KEY` from your Buildkite secrets or an agent environment hook.
+Try the example with Node.js 22 or later on the agent. Open [StaticBox pipeline setup](https://staticbox.co/staging?ref=buildkite_plugin#pipeline), choose **Open pipeline setup**, then **Create pipeline key**. Add your email in the box to keep it for the free seven-day trial. After that, it's $5 per month per browser. Set the key as `STATICBOX_API_KEY` from your Buildkite secrets or an agent environment hook.
 
 ```yaml
 steps:
